@@ -1,3 +1,4 @@
+<img width="1536" height="1024" alt="ai-traffic-incident-detection-demo" src="https://github.com/user-attachments/assets/347f50c7-fc89-41fa-ba33-b66bf797c1c1" />
 # AI-Based Traffic Incident Detection and Road Safety Analytics
 
 An intelligent road safety framework that combines Computer Vision, Deep Learning, and video analytics to detect potential traffic incidents, identify abnormal road activities, and generate automated safety alerts from traffic surveillance footage.
